@@ -1,4 +1,4 @@
-### Usage
+## Usage
 The Python 3 API is extremely easy to use and can be integrated within any Unix environment (_with pre-requisites_). To start using the API in CLI mode, just type the following:
 
     ./pyvfeed.py 
@@ -27,6 +27,7 @@ The simple `help` will indicate how to use the CLI.
 
 **For confidentiality reasons, we will not publish full JSON extracts with all our sources. Only sample JSON extract will be displayed**
 
+## Methods
 ### Getting information
 
 The basic vulnerability information extraction can be achieved using the `--information` method.
@@ -318,3 +319,37 @@ The method `--exploitation` will be leverage to get all data regarding any PoC o
       ]
     }
  
+## Modules
+
+### Exporting data to JSON or YAML
+
+The `export` module offers the ability to store vulnerability metadata into a JSON or YAML files. Therefore, the API will execute all the methods and grab the available information. The exported file is stored at the 'export' repository set in `Getting started` chapter.
+
+    ./pyvfeed.py --export CVE-2017-9805
+
+The result is stored into the directory `/Users/dev/Documents/test/pro/export` as **CVE-2017-9805.json**
+
+The JSON will look like ( DATA REMOVED FOR CONFIDENTIALITY PURPOSES)
+
+    {  
+       "information":{  },
+       "classification":{  },
+       "risk":{  },
+       "inspection":{  },
+       "exploitation":[  ],
+       "defense":{  }
+    }
+
+### Updating database
+
+Whenever a new customer is validated to acquire a license, a subscription email will be sent with the API keys.
+Review the `Getting Started` chapter for more information.
+
+The update process is leveraged using the following method `--update`
+
+    ./pyvfeed.py --update
+    [+] Checking update status ...
+	    [-] Downloading update
+	    [-] Checksum verification 48a923ae7aa9d6a34b2a7e5ad3acc182627af923c1132c330a72dd6a680bd6c0
+	    [-] Already updated
+    [+] Cleaning tmp downloads .
