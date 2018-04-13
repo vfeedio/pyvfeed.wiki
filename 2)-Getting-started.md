@@ -17,13 +17,13 @@ The API generates vulnerability outputs into different formats such as JSON and 
 The database is as well deployed according to different licensed plans (Pro or Enterprise) in the Amazon S3. In order to automatically download the updates, the **Amazon Boto3 is required**.
 
 #### pyyaml
-`sudo python3 -m pip install pyyaml`
+    sudo python3 -m pip install pyyaml
 
 #### boto3
-`sudo python3 -m pip install boto3`
+    sudo python3 -m pip install boto3
 
 #### pyvfeed
-`git clone https://github.com/vfeedio/pyvfeed.git`
+    git clone https://github.com/vfeedio/pyvfeed.git
 
 ## Database deployment
 The vFeed database is a SQLite database that stores the whole mapping metadata. The database is a mandatory masterpiece of the vFeed Pro and Enterprise. 
@@ -38,9 +38,9 @@ Once you have received the **subscription email** with the following license inf
 
 You will need to edit the configuration file `common/config.py` and locate `subscription` tag to report your information as follow:
 
-`subscription = {"access_key": 'YOUR_ACCESS_KEY',`
-                `"secret_key": 'YOUR_SECRET_KEY',`
-                `"plan": 'YOUR_PLAN'}`
+    subscription = {"access_key": 'YOUR_ACCESS_KEY',
+                    "secret_key": 'YOUR_SECRET_KEY',
+                    "plan": 'YOUR_PLAN'}
 
 Before initiating the database update, you need to set up the location.
 
@@ -50,9 +50,9 @@ You will have the choice to deploy your database package (literally the sqlite v
 #### database repository
 To proceed, you will need to edit the configuration file `common/config.py` and locate `database` tag
 
-database = {"file": 'vfeed.db',
-            "path": 'YOUR_DB_PATH',
-            } 
+    database = {"file": 'vfeed.db',
+                "path": 'YOUR_DB_PATH',
+                } 
 
 Modify **YOUR_DB_PATH** to whatever suits you (example: /home/subscriptions/db/)
 
@@ -61,7 +61,7 @@ As a result, the directory `/home/subscriptions/db/` will be then used to store 
 #### export repository
 To proceed, you will need to edit the configuration file `common/config.py` and locate `export` tag
 
-export = {"path": 'YOUR_EXPORT_PATH'}
+    export = {"path": 'YOUR_EXPORT_PATH'}
 
 Modify **YOUR_EXPORT_PATH** to whatever suits you (example: /home/subscriptions/db/export/)
 
