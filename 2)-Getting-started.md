@@ -65,4 +65,4 @@ export = {"path": 'YOUR_EXPORT_PATH'}
 
 Modify **YOUR_EXPORT_PATH** to whatever suits you (example: /home/subscriptions/db/export/)
 
-As a result, all exported vulnerability JSON or YAML files will be stored into `/home/subscriptions/db/export/` will be then used to store the `vfeed.db`. 
+As a result, all exported vulnerability JSON or YAML files will be stored into `/home/subscriptions/db/export/`.
