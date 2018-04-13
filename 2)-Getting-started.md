@@ -22,4 +22,20 @@ The database is as well deployed according to different plans (Pro or Enterprise
 ## Database deployment
 The vFeed database is a SQLite database that stores the whole mapping metadata. The database is a mandatory masterpiece of the vFeed Pro and Enterprise. 
 
-You can [subscribe](https://vfeed.io/pricing) to the plan that suits and get your API keys.  
+You have to [subscribe](https://vfeed.io/pricing) to the plan that suits you and receive your keys.
+  
+#### keys install
+Once you have received the subscription email with your
+* Access key
+* Secret key
+* Subscription plan
+
+You will need to edit the `config.py` and locate `subscription` tag to report your information as follow:
+
+`subscription = {"access_key": 'YOUR_ACCESS_KEY',`
+                `"secret_key": 'YOUR_SECRET_KEY',`
+                `"plan": 'YOUR_PLAN'}`
+
+Before initiating the database update, you need to set up the location.
+
+## Setting up database and export repositories
