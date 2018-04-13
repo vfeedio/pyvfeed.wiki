@@ -25,7 +25,7 @@ The Python 3 API is extremely easy to use and can be integrated within any Unix 
 
 The simple `help` will indicate how to use the CLI.
 
-**For confidentiality reasons, we will not publish full JSON extracts with all our sources. Only sample JSON extract will be displayed. **
+**For confidentiality reasons, we will not publish full JSON extracts with all our sources. Only sample JSON extract will be displayed**
 
 ### Getting information
 
@@ -64,16 +64,16 @@ The result is a JSON output.
         "vendor": "MISC",
         "url": "https://blogs.apache.org/foundation/entry/apache-struts-statement-on-equifax"
       },
-     ( ------ SAMPLE DATA ONLY ---------- )
+    DATA REMOVED FOR CONFIDENTIALITY PURPOSES
 
 ### Getting classification
 
 Targets and weaknesses can be retrieved using `--classification` method:
 
-./pyvfeed.py --classification CVE-2017-9805
-{
-  "classification": {
-    "targets": [
+    ./pyvfeed.py --classification CVE-2017-9805
+    {
+      "classification": {
+        "targets": [
       {
         "title": "Apache Software Foundation Struts 2.1.2",
         "cpe2.2": "cpe:/a:apache:struts:2.1.2",
@@ -88,7 +88,7 @@ Targets and weaknesses can be retrieved using `--classification` method:
         "title": "Apache Software Foundation Struts 2.1.4",
         "cpe2.2": "cpe:/a:apache:struts:2.1.4",
         "cpe2.3": "cpe:2.3:a:apache:struts:2.1.4:*:*:*:*:*:*:*"
-
+         DATA REMOVED FOR CONFIDENTIALITY PURPOSES
     ],
     "weaknesses": [
       {
@@ -98,7 +98,7 @@ Targets and weaknesses can be retrieved using `--classification` method:
           "title": "Deserialization of Untrusted Data",
           "relationship": "CWE-915,CWE-913",
           "url": "https://cwe.mitre.org/data/definitions/502.html",
-          "attack_patterns": null,
+          "attack_patterns": REMOVED,
           "ranking": {
             "category": [
               {
@@ -116,20 +116,205 @@ Targets and weaknesses can be retrieved using `--classification` method:
                     "url": "https://cwe.mitre.org/data/definitions/858.html"
                   }
                 }
-              },
-              {
-                "SFP Secondary Cluster: Tainted Input to Variable": {
-                  "parameters": {
-                    "id": "CWE-994",
-                    "url": "https://cwe.mitre.org/data/definitions/994.html"
-                  }
-                }
-              }
-            ],
-            "wasc": null
+
+            DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+
+
           }
         }
       }
     ]
-  }
-}
+
+### Getting risk
+
+The risk scores, severity and more metrics are displayed using the following method `--risk`:
+
+    ./pyvfeed.py --risk CVE-2017-9805
+    {
+      "risk": {
+    "cvss": {
+      "cvss2": {
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+        "base_score": "6.8",
+        "impact_score": "6.4",
+        "exploit_score": "8.6",
+        "access_vector": "NETWORK",
+        "access_complexity": "MEDIUM",
+        "authentication": "NONE",
+        "confidentiality_impact": "PARTIAL",
+        "integrity_impact": "PARTIAL",
+        "availability_impact": "PARTIAL"
+      },
+      "cvss3": {
+        "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "base_score": "8.1",
+        "impact_score": "5.9",
+        "exploit_score": "2.2",
+        "attack_vector": "NETWORK",
+        "attack_complexity": "HIGH",
+        "privileges_required": "NONE",
+        "user_interaction": "NONE",
+        "score": "UNCHANGED",
+        "confidentiality_impact": "HIGH",
+        "integrity_impact": "HIGH",
+        "availability_impact": "HIGH"
+      }
+    }
+
+### Getting defense rules
+
+Patches, fixes, hot fixes, bugs ids, rules etc are retrieved using `--defense`:
+
+    ./pyvfeed.py --defense CVE-2017-9805
+    {
+      "defense": {
+    "preventive": [
+      {
+        "bid": [
+          {
+            "id": "100609",
+            "parameters": {
+              "family": "bulletin",
+              "url": "http://www.securityfocus.com/bid/100609"
+            }
+          }
+        ]
+      },
+      {
+        "certvn": [
+          {
+            "id": "VU#112992",
+            "parameters": {
+              "family": "bulletin",
+              "url": "https://www.kb.cert.org/vuls/id/112992"
+            }
+          }
+        ]
+      },
+      {
+        "cisco": [
+          {
+            "id": "cisco-sa-20170907-struts2",
+            "parameters": {
+              "family": "bulletin",
+              "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170907- (                
+    DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+            }
+          }
+        ]
+      }
+    ],
+    "detective": [
+      {
+        "snort": [
+          {
+            "id": "44315",
+            "parameters": {
+              "family": "attempted-admin",
+              "title": "SERVER-WEBAPP Java XML deserialization remote code execution attempt",
+              "url": "https://snort.org/rule_docs/1-44315/"
+            }
+          }
+        ]
+      },
+      {
+        "suricata": [
+          {
+            "id": "2024663",
+            "parameters": {
+              "family": "attempted-user",
+              "title": "ET EXPLOIT Apache Struts 2 REST Plugin XStream RCE (ProcessBuilder)",
+              "url": "http://doc.emergingthreats.net/2024663/"
+            }
+          },
+          {
+          DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+            }
+          }
+        ]
+      }
+    ]
+
+### Getting inspection scripts (remote and local vulnerability scanners)
+
+The method `--inspection` will be leverage to get all data regarding remote and local scanners signatures that can detect the vulnerability
+
+    ./pyvfeed.py --inspect CVE-2017-9805
+    {
+      "inspection": {
+    "remote": [
+      {
+        "nessus": [
+          {
+            "id": "102960",
+            "parameters": {
+              "family": "Misc.",
+              "name": "Apache Struts 2.1.x >= 2.1.2 / 2.2.x / 2.3.x < 2.3.34 / 2.5.x < 2.5.13 Multiple Vulnerabilities",
+              "file": "struts_2_5_13.nasl",
+              "url": "https://www.tenable.com/plugins/index.php?view=single&id=102960"
+            }
+          },
+          {
+            "id": "102977",
+            "parameters": {
+              "family": "CGI abuses",
+              "name": "Apache Struts 2 REST Plugin XStream XML Request Deserialization RCE",
+              "file": "struts_2_5_13_rest_rce.nasl",
+              "url": "https://www.tenable.com/plugins/index.php?view=single&id=102977"
+            }
+          },
+          {
+            "id": "103536",
+            "parameters": {
+              "family": "CGI abuses",
+              "name": "MySQL Enterprise Monitor 3.2.x < 3.2.9.2249 / 3.3.x < 3.3.5.3292 / 3.4.x < 3.4.3.4225 Multiple Vulnerabilities (October 2017 CPU)",
+              "file": "mysql_enterprise_monitor_3_4_3_4225.nasl",
+              "url": "https://www.tenable.com/plugins/index.php?view=single&id=103536"
+            }
+          }
+        ]
+            DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+            }
+          }
+        ]
+      }
+    ],
+    "local": [
+      {
+           DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+            }
+          }
+        ]
+      }
+    ]
+  
+### Getting exploits scripts (from different sources, tools etc)
+
+The method `--exploitation` will be leverage to get all data regarding any PoC or exploit that can be used the to test the vulnerability
+
+    ./pyvfeed.py --exploitation CVE-2017-9805
+    {
+      "exploitation": [
+    {
+      "exploitdb": [
+        {
+             DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+    {
+      "metasploit": [
+        {
+          "id": "struts2_rest_xstream.rb",
+          "parameters": {
+            "name": "Apache Struts 2 REST Plugin XStream RCE",
+            "file": "modules/exploits/multi/http/struts2_rest_xstream.rb",
+            "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/struts2_rest_xstream.rb"
+          }
+        }
+      ]
+    },
+    {
+              DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+          }
+        }
+      ]
+    }
+ 
