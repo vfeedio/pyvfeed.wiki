@@ -26,6 +26,5 @@ You will need to use the update command to first deploy the database.
 	  [-] Unpacking /Users/dev/Documents/test/pro/db/vfeed.db.tgz
     [+] Cleaning tmp downloads ...
 
-If no error is reported. It means everything went well. You can then find the `vfeed.db` extracted into the appropriate repository `/Users/dev/Documents/test/pro/db/` as instructed in the configuration file `config.py`
-
+If no error is throwed, it means everything went well. You can then find the `vfeed.db` extracted into the appropriate repository `/Users/dev/Documents/test/pro/db/` as instructed in the configuration file `config.py`
 
