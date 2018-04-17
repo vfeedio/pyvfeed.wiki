@@ -16,11 +16,16 @@ The API generates vulnerability outputs into different formats such as JSON and 
 
 The database is as well deployed according to different licensed plans (Pro or Enterprise) in the Amazon S3. In order to automatically download the updates, the **Amazon Boto3 is required**.
 
+You can install the requirements one by one or use the `requirements.txt` file.
+
 #### pyyaml
     sudo python3 -m pip install pyyaml
 
 #### boto3
     sudo python3 -m pip install boto3
+
+#### using requirements.txt
+    sudo python3 -m pip install -r requirements.txt
 
 #### pyvfeed
     git clone https://github.com/vfeedio/pyvfeed.git
