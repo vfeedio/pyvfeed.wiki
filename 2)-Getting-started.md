@@ -2,7 +2,7 @@ Before using the vFeed Pro & Enterprise services, you have to set up the API env
 
 1. Downloading and installing the API and its requirements
 2. Subscribing and deploying the database package
-3. Setting up database and export repository
+3. Setting up the database and export repositories
 
 ## API installation 
 ### Requirements
