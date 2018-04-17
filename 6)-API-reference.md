@@ -1,7 +1,7 @@
 The `api_sample.py` demonstrates the ability to call a method or module, which will be querying the data from your own programs/scripts/products by importing the appropriate libraries.
 
 ### Unified JSON response structure
-The Python 3.x API returns formatted data using JSON with the respect, whenever it is possible, of the following structure:
+The Python 3.x API returns data and error formatted using JSON with the respect, whenever it is possible, of the following structure:
 #### Data response 
 
         "source": [
@@ -132,3 +132,24 @@ The Python 3.x API returns formatted data using JSON with the respect, whenever 
     exploits = Exploitation(cve). get_exploits()
 
     print(exploits)
+
+### Vulnerability exporting
+#### Available methods 
+* `dump_json()`: Exports vulnerability information and attributes into a JSON format. This module calls all available methods and stores the information into a JSON file. The file is moved to the export directory.
+* `dump_yaml()`: Exports vulnerability information and attributes into a YAML format. This module calls all available methods and stores the information into a YAML file. The file is moved to the export directory.
+
+#### API snippet 
+    from core.Export import Export
+
+    cve = "CVE-2017-5715"
+    Export(cve).dump_json()
+    Export(cve). dump_yaml()
+
+### Updating the main vulnerability and threat database
+#### Available methods 
+* `update()`: Updates automatically the vulnerability and threat database whenever the license keys are valid.
+
+#### API snippet 
+    from lib.Update import Update
+
+    Update().update()
