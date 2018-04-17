@@ -1,7 +1,7 @@
 The `api_sample.py` demonstrates the ability to call a method or module, which will be querying the data from your own programs/scripts/products by importing the appropriate libraries.
 
 ### Unified JSON response structure
-The Python 3.x API returns data and error formatted using JSON with the respect, whenever it is possible, of the following structure:
+The Python 3.x API returns formatted data using JSON with the respect, whenever it is possible, of the following structure:
 #### Data response 
 
         "source": [
