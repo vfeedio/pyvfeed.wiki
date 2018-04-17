@@ -345,7 +345,7 @@ The JSON will look like ( DATA REMOVED FOR CONFIDENTIALITY PURPOSES)
 Whenever a new customer is validated to acquire a license, a subscription email will be sent with the API keys.
 Review the `Getting Started` chapter for more information.
 
-The update process is leveraged using the following method `--update`
+The update process is leveraged using the following module `--update`
 
     ./pyvfeed.py --update
     [+] Checking update status ...
