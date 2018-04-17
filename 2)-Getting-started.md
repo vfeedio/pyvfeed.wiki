@@ -12,7 +12,7 @@ Before using the vFeed Pro & Enterprise services, you have to set up the API env
 
 ### Install 
 The newest API package is fully developed into **Python 3.x** as 2.7 EOL date is approaching [1 January 2020](https://github.com/python/devguide/pull/344). 
-The API generates vulnerability outputs into different formats such as JSON and YAML. Hence, PyYAML package needs to be installed.
+The API can export vulnerability outputs into different formats such as JSON or YAML. Hence, **PyYAML package is required**
 
 The database is as well deployed according to different licensed plans (Pro or Enterprise) in the Amazon S3. In order to automatically download the updates, the **Amazon Boto3 is required**.
 
