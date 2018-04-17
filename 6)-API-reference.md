@@ -24,9 +24,9 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 
 ### Vulnerability information
 #### Available methods 
-* `get_info()`: Retrieve basic vulnerability identifier and parameters (summary, published and modified dates)
-* `get_references()`: Retrieve references (vendors and url)
-* `get_all()`: Invoke both` get_info()` and `get_references()`
+* `get_info()`: Retrieves basic vulnerability identifier and parameters (summary, published and modified dates)
+* `get_references()`: Retrieves references (vendors and url)
+* `get_all()`: Invokes both` get_info()` and `get_references()`
 
 #### API snippet 
     from core.Information import Information
@@ -41,9 +41,9 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     print(basic_data)
 
 ### Vulnerability classification
-* `get_targets()`: Retrieve data related to the affected platforms and packages.
-* `get_weaknesses()`: Return information with all weaknesses and identifiers aligned with Mitre standards and other efforts (OWASP, WASC, etc ...)
-* `get_all()`: Invoke both` get_targets()` and `get_weaknesses()`
+* `get_targets()`: Retrieves data related to the affected platforms and packages.
+* `get_weaknesses()`: Returns information with all weaknesses and identifiers aligned with Mitre standards and other efforts (OWASP, WASC, etc ...)
+* `get_all()`: Invokes both` get_targets()` and `get_weaknesses()`
 
 #### API snippet 
     from core.Classification import Classification
@@ -60,7 +60,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 ### Vulnerability risk
 * `get_cvss2()`: Returns CVSS 2 vectors and scores
 * `get_cvss3()`: Returns CVSS 3 vectors and scores
-* `get_cvss()`: Invoke both` get_cvss2()` and `get_cvss3()`
+* `get_cvss()`: Invokes both` get_cvss2()` and `get_cvss3()`
 
 #### API snippet 
     from core.Risk import Risk
@@ -73,3 +73,62 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     print(cvss2)
     print(cvss3)
     print(cvss)
+
+### Vulnerability defense patches and rules
+#### Available methods 
+* `get_advisory()`: Returns preventive data such patches, fixes, bugs, bulletins 
+* `get_rules()`: Retrieves detective data such IPS / IDS rules and more.
+* `get_all()`: Invokes both` get_advisory()` and `get_rules()`
+
+#### API snippet 
+    # only preventive data
+    from core.Defense import Preventive
+    
+    cve = "cve-2017-5638"
+    advisory = Preventive(cve).get_advisory()
+    print(advisory)
+
+    # only detective data 
+    from core.Defense import Detective
+   
+    cve = "CVE-2017-5638"
+    rules = Detective(cve).get_rules()
+    print(rules)
+
+    # Now lets do both
+    from core.Defense import Defense
+ 
+    cve = "CVE-2017-5638"
+    defense_data = Defense(cve).get_all()
+    print(defense_data)
+
+### Vulnerability inspection signatures
+#### Available methods 
+* `get_remote()`: Returns remote signatures of network/application scanners
+* `get_local()`: Retrieves local signatures of host scanners
+* `get_all()`: Invokes both` get_remote()` and `get_local()`
+
+#### API snippet 
+    # only preventive data
+    from core.Inspection import Inspection
+
+    cve = "CVE-2017-5715"
+    remote_sig = Inspection(cve).get_remote()
+    local_sig = Inspection(cve).get_local()
+    scanners = Inspection(cve).get_all()
+
+    print(remote_sig)
+    print(local_sig)
+    print(scanners)
+    
+### Vulnerability exploitation PoCs
+#### Available methods 
+* `get_exploits()`: Returns exploits and PoCs useful data from different sources
+
+#### API snippet 
+    from core.Exploitation import Exploitation
+
+    cve = "CVE-2017-5715"
+    exploits = Exploitation(cve). get_exploits()
+
+    print(exploits)
