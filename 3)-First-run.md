@@ -2,10 +2,6 @@ As a pre-requisite, you need to first complete the 3 steps described in `Getting
 
 Here is a `config.py` sample:
 
-    vfeed = {"title": 'Python API For vFeed Enterprise & Pro',
-             "email": 'support@vfeed.io',
-             "build": 'Beta 0.9'}
-    
     database = {"file": 'vfeed.db',
                 "path": '/Users/dev/Documents/test/pro/db/',
                }
