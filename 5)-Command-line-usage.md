@@ -340,6 +340,86 @@ The JSON will look like ( DATA REMOVED FOR CONFIDENTIALITY PURPOSES)
        "defense":{  }
     }
 
+### Search the database
+
+The search module returns the result as JSON content. As per today, the available functions are: `search_cve()` and `search_cpe()`. 
+
+Here is an example regarding the `search_cpe()` that accepts both [versions 2.2 and 2.3](https://cpe.mitre.org/about/documents.html)
+
+    ./pyvfeed.py --search cpe:2.3:a:adobe:flash_player:*:*:*:*:*:*:*:*
+    [
+      {
+        "id": "cpe:2.3:a:adobe:flash_player:*:*:*:*:*:*:*:*",
+    "vulnerability": [
+      "CVE-2017-3106",
+      "CVE-2017-3100",
+      "CVE-2017-3099",
+      "CVE-2017-3085",
+      "CVE-2017-3084",
+      "CVE-2017-3083",
+      "CVE-2017-3082",
+      "CVE-2017-3081",
+      "CVE-2017-3080",
+      "CVE-2017-3079",
+      "CVE-2017-3078",
+      "CVE-2017-3077",
+      "CVE-2017-3076",
+      "CVE-2017-3075",
+      "CVE-2017-3074",
+      "CVE-2017-3073",
+      "CVE-2017-3072",
+      "CVE-2017-3071",
+      "CVE-2017-3070",
+      "CVE-2017-3069",
+      "CVE-2017-3068",
+      "CVE-2017-3064",
+      "CVE-2017-3063",
+      "CVE-2017-3062",
+      "CVE-2017-3061",
+      "CVE-2017-3060",
+      "CVE-2017-3059",
+      "CVE-2017-3058",
+      "CVE-2017-3003",
+      "CVE-2017-3002",
+      "CVE-2017-3001",
+      "CVE-2017-3000",
+      "CVE-2017-2999",
+      "CVE-2017-2998",
+      "CVE-2017-2997",
+      "CVE-2017-2996",
+      "CVE-2017-2995",
+      "CVE-2017-2994",
+      "CVE-2017-2993",
+      "CVE-2017-2992",
+      "CVE-2017-2991",
+      "CVE-2017-2990",
+      "CVE-2017-2988",
+      "CVE-2017-2987",
+      "CVE-2017-2986",
+      "CVE-2017-2985",
+      "CVE-2017-2984",
+      "CVE-2017-2982",
+      "CVE-2017-2938",
+      "CVE-2017-2937",
+      "CVE-2017-2936",
+      "CVE-2017-2935",
+      "CVE-2017-2934",
+      "CVE-2017-2933",
+      "CVE-2017-2932",
+      "CVE-2017-2931",
+      "CVE-2017-2930",
+      "CVE-2017-2928",
+      "CVE-2017-2927",
+      "CVE-2017-2926",
+      "CVE-2017-2925",
+      "CVE-2017-11305",
+      "CVE-2017-11292",
+      "CVE-2017-11282",
+      "CVE-2017-11281"
+    ]
+    }
+    ]
+
 ### Updating database
 
 Whenever a new customer is validated to acquire a license, a subscription email will be sent with the API keys.
