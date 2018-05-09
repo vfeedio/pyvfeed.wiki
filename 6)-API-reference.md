@@ -153,3 +153,20 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     from lib.Update import Update
 
     Update().update()
+
+### Basic search module
+#### Available methods 
+* `search_cve()`: Searches for CVE and returns basic information regarding the vulnerability.
+* `search_cpe()`: Searches for CPE (2.2 or 2.3 format) and returns all vulnerabilities that affect the target.
+
+#### API snippet 
+    from lib.Search import Search
+
+    cpe = "cpe:/a:apache:tomcat:7.0.5"
+    print(Search(cpe).search_cpe())
+
+    cpe = "cpe:2.3:a:adobe:flash_player:*:*:*:*:*:*:*:*"
+    print(Search(cpe).search_cpe())
+
+    cve = "cve-2017-3100"
+    print(Search(cve).search_cve())
