@@ -3,9 +3,10 @@ The Python 3 API is extremely easy to use and can be integrated within any Unix 
 
     ./pyvfeed.py 
     usage: pyvfeed.py [-h] [--version] [--update] [--information CVE, CPE]
-                      [--classification CVE, CPE] [--risk CVE, CPE]
-                      [--inspection CVE, CPE] [--exploitation CVE, CPE]
-                      [--defense CVE, CPE] [--export CVE, CPE]
+                  [--classification CVE, CPE] [--risk CVE, CPE]
+                  [--inspection CVE, CPE] [--exploitation CVE, CPE]
+                  [--defense CVE, CPE] [--search cve|cpe|cwe cve|cpe|cwe]
+                  [--export CVE, CPE] [--plugin Plugin name Plugin name]
 
     optional arguments:
       -h, --help            show this help message and exit
@@ -18,10 +19,14 @@ The Python 3 API is extremely easy to use and can be integrated within any Unix 
       --risk CVE, CPE       Get risk data
       --inspection CVE, CPE
                         Get Vulnerability testing data
-      --exploitation CVE, CPE
+     --exploitation CVE, CPE
                         Get exploits and PoCs data
-      --defense CVE, CPE    Get detective, reactive & preventive data
-      --export CVE, CPE     Export all metadata to JSON or YAML file
+     --defense CVE, CPE    Get detective, reactive & preventive data
+     --search cve|cpe|cwe cve|cpe|cwe
+                        Search for CVE, CPE2.2 | CPE2.3 or CWE
+     --export CVE, CPE     Export all metadata to JSON file
+     --plugin Plugin name Plugin name
+                        Load third party plugins
 
 The simple `help` will indicate how to use the CLI.
 
@@ -342,11 +347,15 @@ The JSON will look like ( DATA REMOVED FOR CONFIDENTIALITY PURPOSES)
 
 ### Search the database
 
-The search module returns the result as JSON content. As per today, the available functions are: `search_cve()` and `search_cpe()`. 
+The search module returns the result as JSON content. As per today, the available functions are: `search_cve()`,  `search_cpe()` and `search_cwe(). 
+
+Since version 0.9.8, we have introduced 3 new arguments when using the CLI.
+
+     ./pyvfeed.py --search cve|cpe|cwe Your_Input
 
 Here is an example regarding the `search_cpe()` that accepts both [versions 2.2 and 2.3](https://cpe.mitre.org/about/documents.html)
 
-    ./pyvfeed.py --search cpe:2.3:a:adobe:flash_player:*:*:*:*:*:*:*:*
+    ./pyvfeed.py --search cpe cpe:2.3:a:adobe:flash_player:*:*:*:*:*:*:*:*
     [
       {
         "id": "cpe:2.3:a:adobe:flash_player:*:*:*:*:*:*:*:*",
@@ -419,6 +428,67 @@ Here is an example regarding the `search_cpe()` that accepts both [versions 2.2 
     ]
     }
     ]
+
+The `search_cve()` may return exploits when available.
+
+     ./pyvfeed.py --search cve cve-2017-0199
+     {
+     "description": [
+     {
+      "id": "CVE-2017-0199",
+      "parameters": {
+        "modified": "2018-03-28T01:29Z",
+        "published": "2017-04-12T14:59Z",
+        "summary": "Microsoft Office 2007 SP3, Microsoft Office 2010 SP2, Microsoft Office 2013 SP1, Microsoft     Office 2016, Microsoft Windows Vista SP2, Windows Server 2008 SP2, Windows 7 SP1, Windows 8.1 allow remote attackers to execute arbitrary code via a crafted document, aka \"Microsoft Office/WordPad Remote Code Execution Vulnerability w/Windows API.\""
+      }
+     }
+     ],
+     "exploitation": [
+     {
+      "exploitdb": [
+        {
+          "id": "41894",
+          "parameters": {
+            "title": "Microsoft Word - '.RTF' Remote Code Execution",
+            "file": "exploit-database/exploits/windows/remote/41894.py",
+            "url": "https://www.exploit-db.com/exploits/41894/"
+          }
+        },
+        {
+          "id": "41934",
+          "parameters": {
+            "title": "Microsoft Office Word - '.RTF' Malicious HTA Execution (Metasploit)",
+            "file": "exploit-database/exploits/windows/remote/41934.rb",
+            "url": "https://www.exploit-db.com/exploits/41934/"
+          }
+         DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+        }
+       }
+       ]
+       }
+
+The `search_cwe()` returns all vulnerabilities that affect the type CWE type.
+
+     ./pyvfeed.py --search cwe cwe-89
+     {
+       "id": "CWE-89",
+       "parameters": {
+       "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+       "class": "weakness",
+      "url": "https://cwe.mitre.org/data/definitions/89.html"
+     },
+      "vulnerability": [
+        "CVE-2019-6805",
+        "CVE-2019-6798",
+        "CVE-2019-6691",
+        "CVE-2019-6497",
+        "CVE-2019-6296",
+        "CVE-2019-6295",
+        DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+        }
+       }
+       ]
+       }
 
 ### Updating database
 
