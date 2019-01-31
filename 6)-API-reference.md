@@ -41,19 +41,22 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     print(basic_data)
 
 ### Vulnerability classification
-* `get_targets()`: Retrieves data related to the affected platforms and packages.
+* `get_targets()`: Retrieves data related to the affected platforms (CPEs).
+* `get_packages()`: Retrieves data related to the packages (vendor, product, affected version and the condition).
 * `get_weaknesses()`: Returns information with all weaknesses and identifiers aligned with Mitre standards and other efforts (OWASP, WASC, etc ...)
-* `get_all()`: Invokes both` get_targets()` and `get_weaknesses()`
+* `get_all()`: Invokes both` get_targets()`, `get_packages()` and `get_weaknesses()`
 
 #### API snippet 
     from core.Classification import Classification
 
     cve = "CVE-2017-0199"
     targets = Classification(cve).get_targets()
+    packages = Classification(cve).get_packages()
     weaknesses = Classification(cve).get_weaknesses()
     classification_data = Classification(cve).get_all()
 
     print(targets)
+    print(packages)
     print(weaknesses)
     print(classification_data)
 
@@ -157,6 +160,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 ### Basic search module
 #### Available methods 
 * `search_cve()`: Searches for CVE and returns basic information regarding the vulnerability.
+* `search_cwe()`: Searches for CWE and returns all vulnerabilities that affect the CWE.
 * `search_cpe()`: Searches for CPE (2.2 or 2.3 format) and returns all vulnerabilities that affect the target.
 
 #### API snippet 
@@ -170,3 +174,6 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 
     cve = "cve-2017-3100"
     print(Search(cve).search_cve())
+
+    cwe = "cwe-89"
+    print(Search(cve).search_cwe())
