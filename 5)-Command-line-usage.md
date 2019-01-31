@@ -74,7 +74,7 @@ The result is a JSON output.
 
 ### Getting classification
 
-Targets and weaknesses can be retrieved using `--classification` method:
+Targets, packages and weaknesses can be retrieved using `--classification` method:
 
     ./pyvfeed.py --classification CVE-2017-9805
     {
@@ -124,8 +124,29 @@ Targets and weaknesses can be retrieved using `--classification` method:
                 }
 
             DATA REMOVED FOR CONFIDENTIALITY PURPOSES
-
-
+     "packages": [
+      {
+        "apache": [
+          {
+            "product": "struts",
+            "version": {
+              "affected": "2.1.2",
+              "condition": "equal"
+            }
+          },
+          {
+            "product": "struts",
+            "version": {
+              "affected": "2.1.3",
+              "condition": "equal"
+            }
+          },
+          {
+            "product": "struts",
+            "version": {
+              "affected": "2.1.4",
+              "condition": "equal"
+        DATA REMOVED FOR CONFIDENTIALITY PURPOSES
           }
         }
       }
