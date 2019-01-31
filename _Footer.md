@@ -1,1 +1,1 @@
-##### API Basic Documentation  ----  pyvfeed beta version 0.9.4
+##### API Basic Documentation  ----  pyvfeed version 0.9.8
