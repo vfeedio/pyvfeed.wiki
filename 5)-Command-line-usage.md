@@ -79,23 +79,52 @@ Targets, packages and weaknesses can be retrieved using `--classification` metho
     ./pyvfeed.py --classification CVE-2017-9805
     {
       "classification": {
-        "targets": [
-      {
-        "title": "Apache Software Foundation Struts 2.1.2",
-        "cpe2.2": "cpe:/a:apache:struts:2.1.2",
-        "cpe2.3": "cpe:2.3:a:apache:struts:2.1.2:*:*:*:*:*:*:*"
-      },
-      {
-        "title": "Apache Software Foundation Struts 2.1.3",
-        "cpe2.2": "cpe:/a:apache:struts:2.1.3",
-        "cpe2.3": "cpe:2.3:a:apache:struts:2.1.3:*:*:*:*:*:*:*"
-      },
-      {
-        "title": "Apache Software Foundation Struts 2.1.4",
-        "cpe2.2": "cpe:/a:apache:struts:2.1.4",
-        "cpe2.3": "cpe:2.3:a:apache:struts:2.1.4:*:*:*:*:*:*:*"
-         DATA REMOVED FOR CONFIDENTIALITY PURPOSES
+        "id": 1,
+        "parameters": [
+          {
+            "title": "Apache Software Foundation Struts 2.1.2",
+            "cpe2.2": "cpe:/a:apache:struts:2.1.2",
+            "version_affected": {
+              "from": "",
+              "to": ""
+            },
+            "cpe2.3": "cpe:2.3:a:apache:struts:2.1.2:*:*:*:*:*:*:*"
+          },
+          {
+            "title": "Apache Software Foundation Struts 2.1.3",
+            "cpe2.2": "cpe:/a:apache:struts:2.1.3",
+            "version_affected": {
+              "from": "",
+              "to": ""
+            },
+            "cpe2.3": "cpe:2.3:a:apache:struts:2.1.3:*:*:*:*:*:*:*"
+          },
+
     ],
+     "packages": [
+      {
+        "apache": [
+          {
+            "product": "struts",
+            "version": {
+              "condition": "equal",
+              "affected": "2.1.2"
+            }
+          },
+          {
+            "product": "struts",
+            "version": {
+              "condition": "equal",
+              "affected": "2.1.3"
+            }
+          },
+          {
+            "product": "struts",
+            "version": {
+              "condition": "equal",
+              "affected": "2.1.4"
+            }
+          },
     "weaknesses": [
       {
         "id": "CWE-502",
