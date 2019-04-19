@@ -101,30 +101,6 @@ Targets, packages and weaknesses can be retrieved using `--classification` metho
           },
 
     ],
-     "packages": [
-      {
-        "apache": [
-          {
-            "product": "struts",
-            "version": {
-              "condition": "equal",
-              "affected": "2.1.2"
-            }
-          },
-          {
-            "product": "struts",
-            "version": {
-              "condition": "equal",
-              "affected": "2.1.3"
-            }
-          },
-          {
-            "product": "struts",
-            "version": {
-              "condition": "equal",
-              "affected": "2.1.4"
-            }
-          },
     "weaknesses": [
       {
         "id": "CWE-502",
