@@ -43,7 +43,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     print(basic_data)
 
 ### Vulnerability classification
-* `get_targets()`: Retrieves data related to the affected platforms (CPEs).
+* `get_targets()`: Retrieves data related to the affected platforms and configurations (CPEs).
 * `get_packages()`: Retrieves data related to the packages (vendor, product, affected version and the condition).
 * `get_weaknesses()`: Returns information with all weaknesses and identifiers aligned with Mitre standards and other efforts (OWASP, WASC, etc ...)
 * `get_all()`: Invokes both` get_targets()`, `get_packages()` and `get_weaknesses()`
