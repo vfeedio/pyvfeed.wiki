@@ -1,7 +1,7 @@
 The `api_sample.py` demonstrates the ability to call a method or module, which will be querying the data from your own programs/scripts/products by importing the appropriate libraries.
 
 ### Unified JSON response structure
-The Python 3.x API returns data and error formatted using JSON with the respect, whenever it is possible, of the following structure:
+The Python 3.x API returns data and error formatted using JSON with the respect, whenever it is possible, of the following [structure](https://raw.githubusercontent.com/vfeedio/pyvfeed/master/schema/schema.json):
 #### Data response 
 
         "source": [
@@ -21,6 +21,8 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
       "status": "The whole captured error",
       "success": "status of the error such as false or true"
     }
+
+[Here is a schema](https://raw.githubusercontent.com/vfeedio/pyvfeed/master/schema/schema.json) to validate data structure.
 
 ### Vulnerability information
 #### Available methods 
