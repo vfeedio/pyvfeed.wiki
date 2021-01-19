@@ -22,7 +22,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
       "success": "status of the error such as false or true"
     }
 
-[Here is a schema](https://raw.githubusercontent.com/vfeedio/pyvfeed/master/schema/schema.json) to validate data structure.
+[Here is a schema v1.2](https://raw.githubusercontent.com/vfeedio/pyvfeed/master/schema/schema-v1.2.json) to validate data structure.
 
 ### Vulnerability information
 #### Available methods 
