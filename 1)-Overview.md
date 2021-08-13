@@ -3,7 +3,7 @@ It consists of a set of classes you can either invoke from your software or comm
 
 The API generates JSON or YAML format outputs to fully describe in detail vulnerabilities and threats. It can be leveraged as input by third-party vendors to enhance their malware, vulnerability or threat intelligence products capabilities.
 
-The database package must be requested from [vFeed IO](https://vfeed.io) 
+The database package must be requested from [vFeed, Inc.](https://vfeed.io) 
 
 
 `The techniques and output formats of vFeed IO are patented and protected by the U.S. Patent and Trade Office (United States Patent No. 9,871,815)`
