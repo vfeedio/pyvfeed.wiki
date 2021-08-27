@@ -198,325 +198,325 @@ The risk scores, severity and more metrics are displayed using the following met
 Patches, fixes, hot fixes, bugs ids, rules etc are retrieved using `--defense`:
 
     ./pyvfeed.py --defense CVE-2017-9805
-{
-  "defense": {
-    "preventive": {
-      "bulletins": [
-        {
-          "bid": [
-            {
-              "id": "100609",
-              "parameters": {
-                "class": "bulletin",
-                "url": "http://www.securityfocus.com/bid/100609"
-              }
-            }
-          ]
-        },
-        {
-          "certvn": [
-            {
-              "id": "VU#112992",
-              "parameters": {
-                "class": "bulletin",
-                "url": "https://www.kb.cert.org/vuls/id/112992"
-              }
-            }
-          ]
-        },
-        {
-          "cisco": [
-            {
-              "id": "cisco-sa-20170907-struts2",
-              "parameters": {
-                "class": "fix",
-                "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170907-struts2"
-              }
-            }
-          ]
-        },
-        {
-          "oracle": [
-            {
-              "id": "alert",
-              "parameters": {
-                "class": "fix",
-                "url": "http://www.oracle.com/technetwork/security-advisory/alert-cve-2017-9805-3889403.html"
-              }
-            }
-          ]
-        },
-        {
-          "redhat": [
-            {
-              "id": "1488482",
-              "parameters": {
-                "class": "bug",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1488482"
-              }
-            }
-          ]
-        }
-      ],
-      "patches": [
-        {
-          "redhat": {
-            "date_published": "2017-09-05T00:00:00Z",
-            "description": "The REST Plugin in Apache Struts2 is using a XStreamHandler with an instance of XStream for deserialization without any type filtering which could lead to Remote Code Execution when deserializing XML payloads. An attacker could use this flaw to execute arbitrary code or conduct further attacks.|The REST Plugin in Apache Struts 2.1.1 through 2.3.x before 2.3.34 and 2.5.x before 2.5.13 uses an XStreamHandler with an instance of XStream for deserialization without any type filtering, which can lead to Remote Code Execution when deserializing XML payloads.|",
-            "packages": [
-              {
-                "struts": [
-                  {
-                    "product": "Red Hat Enterprise Linux 5",
-                    "version_fixed": "",
-                    "version_not_fixed": "struts",
-                    "status": "Not affected"
-                  },
-                  {
-                    "product": "Red Hat JBoss Data Virtualization 6",
-                    "version_fixed": "",
-                    "version_not_fixed": "struts",
-                    "status": "Not affected"
-                  },
-                  {
-                    "product": "Red Hat JBoss Fuse Service Works 6",
-                    "version_fixed": "",
-                    "version_not_fixed": "struts",
-                    "status": "Not affected"
-                  },
-                  {
-                    "product": "Red Hat JBoss Operations Network 3",
-                    "version_fixed": "",
-                    "version_not_fixed": "struts",
-                    "status": "Not affected"
-                  },
-                  {
-                    "product": "Red Hat Satellite 5",
-                    "version_fixed": "",
-                    "version_not_fixed": "struts",
-                    "status": "Not affected"
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "ubuntu": {
-            "date_published": "2017-09-15T19:29:00Z",
-            "description": "The REST Plugin in Apache Struts 2.1.1 through 2.3.x before 2.3.34 and 2.5.x before 2.5.13 uses an XStreamHandler with an instance of XStream for deserialization without any type filtering, which can lead to Remote Code Execution when deserializing XML payloads.",
-            "packages": [
-              {
-                "libstruts1.2-java": [
-                  {
-                    "product": "trusty",
-                    "version_fixed": "",
-                    "version_not_fixed": "code not present",
-                    "status": "not-affected"
-                  },
-                  {
-                    "product": "cosmic",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "artful",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "devel",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "precise/esm",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "bionic",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "upstream",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "needed"
-                  },
-                  {
-                    "product": "xenial",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "vivid/ubuntu-core",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "zesty",
-                    "version_fixed": "",
-                    "version_not_fixed": "",
-                    "status": "DNE"
-                  },
-                  {
-                    "product": "trusty/esm",
-                    "version_fixed": "",
-                    "version_not_fixed": "trusty was not-affected [code not present]",
-                    "status": "DNE"
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      ]
-    },
-    "detective": [
-      {
-        "juniper": [
-          {
-            "id": "HTTP:APACHE:APACHE-REST-DE-SRL2",
-            "parameters": {
-              "class": "HTTP",
-              "title": "An insecure deserialization vulnerability has been discovered in Apache Struts 2 REST Plugin. A remote attacker could exploit this vulnerability by sending a crafted request to the target server. Successful exploitation will allow an attacker to execute arbitrary code with the privileges of the server.",
-              "url": "https://threatlabs.juniper.net/home/search/#/details/?sigtype=ips&sigid=HTTP:APACHE:APACHE-REST-DE-SRL2"
-            }
-          },
-          {
-            "id": "HTTP:APACHE:APACHE-REST-DE-SRL1",
-            "parameters": {
-              "class": "HTTP",
-              "title": "An insecure deserialization vulnerability has been discovered in Apache Struts 2 REST Plugin. A remote attacker could exploit this vulnerability by sending a crafted request to the target server. Successful exploitation will allow an attacker to execute arbitrary code with the privileges of the server.",
-              "url": "https://threatlabs.juniper.net/home/search/#/details/?sigtype=ips&sigid=HTTP:APACHE:APACHE-REST-DE-SRL1"
-            }
-          }
-        ]
-      },
-      {
-        "snort": [
-          {
-            "id": "44315",
-            "parameters": {
-              "class": "attempted-admin",
-              "title": "SERVER-WEBAPP Java XML deserialization remote code execution attempt",
-              "url": "https://snort.org/rule_docs/1-44315/"
-            }
-          }
-        ]
-      },
-      {
-        "suricata": [
-          {
-            "id": "2024663",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin XStream RCE (ProcessBuilder)",
-              "url": "http://doc.emergingthreats.net/2024663/"
-            }
-          },
-          {
-            "id": "2024664",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin XStream RCE (Runtime.Exec)",
-              "url": "http://doc.emergingthreats.net/2024664/"
-            }
-          },
-          {
-            "id": "2024668",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin ysoserial Usage (B64) 1",
-              "url": "http://doc.emergingthreats.net/2024668/"
-            }
-          },
-          {
-            "id": "2024669",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin ysoserial Usage (B64) 2",
-              "url": "http://doc.emergingthreats.net/2024669/"
-            }
-          },
-          {
-            "id": "2024670",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin ysoserial Usage (B64) 3",
-              "url": "http://doc.emergingthreats.net/2024670/"
-            }
-          },
-          {
-            "id": "2024671",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin (B64) 4",
-              "url": "http://doc.emergingthreats.net/2024671/"
-            }
-          },
-          {
-            "id": "2024672",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin (B64) 5",
-              "url": "http://doc.emergingthreats.net/2024672/"
-            }
-          },
-          {
-            "id": "2024673",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin (B64) 6",
-              "url": "http://doc.emergingthreats.net/2024673/"
-            }
-          },
-          {
-            "id": "2024674",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin (Runtime.Exec)",
-              "url": "http://doc.emergingthreats.net/2024674/"
-            }
-          },
-          {
-            "id": "2024675",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin (ProcessBuilder)",
-              "url": "http://doc.emergingthreats.net/2024675/"
-            }
-          },
-          {
-            "id": "2024843",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET SCAN struts-pwn User-Agent",
-              "url": "http://doc.emergingthreats.net/2024843/"
-            }
-          },
-          {
-            "id": "2027516",
-            "parameters": {
-              "class": "attempted-user",
-              "title": "ET EXPLOIT Apache Struts 2 REST Plugin Vulnerability (CVE-2017-9805)",
-              "url": "http://doc.emergingthreats.net/2027516/"
-            }
-          }
-        ]
-      }
-    ]
-  }
-}
+`{`
+  `"defense": {`
+    `"preventive": {`
+      `"bulletins": [`
+        `{`
+          `"bid": [`
+            `{`
+              `"id": "100609",`
+              `"parameters": {`
+                `"class": "bulletin",`
+                `"url": "http://www.securityfocus.com/bid/100609"`
+              `}`
+            `}`
+          `]`
+        `},`
+        `{`
+          `"certvn": [`
+            `{`
+              `"id": "VU#112992",`
+              `"parameters": {`
+                `"class": "bulletin",`
+                `"url": "https://www.kb.cert.org/vuls/id/112992"`
+              `}`
+            `}`
+          `]`
+        `},`
+        `{`
+          `"cisco": [`
+            `{`
+              `"id": "cisco-sa-20170907-struts2",`
+              `"parameters": {`
+                `"class": "fix",`
+                `"url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170907-struts2"`
+              `}`
+            `}`
+          `]`
+        `},`
+        `{`
+          `"oracle": [`
+            `{`
+              `"id": "alert",`
+              `"parameters": {`
+                `"class": "fix",`
+                `"url": "http://www.oracle.com/technetwork/security-advisory/alert-cve-2017-9805-3889403.html"`
+              `}`
+            `}`
+          `]`
+        `},`
+        `{`
+          `"redhat": [`
+            `{`
+              `"id": "1488482",`
+              `"parameters": {`
+                `"class": "bug",`
+                `"url": "https://bugzilla.redhat.com/show_bug.cgi?id=1488482"`
+              `}`
+            `}`
+          `]`
+        `}`
+      `],`
+      `"patches": [`
+        `{`
+          `"redhat": {`
+            `"date_published": "2017-09-05T00:00:00Z",`
+            `"description": "The REST Plugin in Apache Struts2 is using a XStreamHandler with an instance of XStream for deserialization without any type filtering which could lead to Remote Code Execution when deserializing XML payloads. An attacker could use this flaw to execute arbitrary code or conduct further attacks.|The REST Plugin in Apache Struts 2.1.1 through 2.3.x before 2.3.34 and 2.5.x before 2.5.13 uses an XStreamHandler with an instance of XStream for deserialization without any type filtering, which can lead to Remote Code Execution when deserializing XML payloads.|",`
+            `"packages": [`
+              `{`
+                `"struts": [`
+                  `{`
+                    `"product": "Red Hat Enterprise Linux 5",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "struts",`
+                    `"status": "Not affected"`
+                  `},`
+                  `{`
+                    `"product": "Red Hat JBoss Data Virtualization 6",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "struts",`
+                    `"status": "Not affected"`
+                  `},`
+                  `{`
+                    `"product": "Red Hat JBoss Fuse Service Works 6",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "struts",`
+                    `"status": "Not affected"`
+                  `},`
+                  `{`
+                    `"product": "Red Hat JBoss Operations Network 3",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "struts",`
+                    `"status": "Not affected"`
+                  `},`
+                  `{`
+                    `"product": "Red Hat Satellite 5",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "struts",`
+                    `"status": "Not affected"`
+                  `}`
+                `]`
+              `}`
+            `]`
+          `}`
+        `},`
+        `{`
+          `"ubuntu": {`
+            `"date_published": "2017-09-15T19:29:00Z",`
+            `"description": "The REST Plugin in Apache Struts 2.1.1 through 2.3.x before 2.3.34 and 2.5.x before 2.5.13 uses an XStreamHandler with an instance of XStream for deserialization without any type filtering, which can lead to Remote Code Execution when deserializing XML payloads.",`
+            `"packages": [`
+              `{`
+                `"libstruts1.2-java": [`
+                  `{`
+                    `"product": "trusty",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "code not present",`
+                    `"status": "not-affected"`
+                  `},`
+                  `{`
+                    `"product": "cosmic",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "artful",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "devel",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "precise/esm",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "bionic",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "upstream",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "needed"`
+                  `},`
+                  `{`
+                    `"product": "xenial",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "vivid/ubuntu-core",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "zesty",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "",`
+                    `"status": "DNE"`
+                  `},`
+                  `{`
+                    `"product": "trusty/esm",`
+                    `"version_fixed": "",`
+                    `"version_not_fixed": "trusty was not-affected [code not present]",`
+                    `"status": "DNE"`
+                  `}`
+                `]`
+              `}`
+            `]`
+          `}`
+        `}`
+      `]`
+    `},`
+    `"detective": [`
+      `{`
+        `"juniper": [`
+          `{`
+            `"id": "HTTP:APACHE:APACHE-REST-DE-SRL2",`
+            `"parameters": {`
+              `"class": "HTTP",`
+              `"title": "An insecure deserialization vulnerability has been discovered in Apache Struts 2 REST Plugin. A remote attacker could exploit this vulnerability by sending a crafted request to the target server. Successful exploitation will allow an attacker to execute arbitrary code with the privileges of the server.",`
+              `"url": "https://threatlabs.juniper.net/home/search/#/details/?sigtype=ips&sigid=HTTP:APACHE:APACHE-REST-DE-SRL2"`
+            `}`
+          `},`
+          `{`
+            `"id": "HTTP:APACHE:APACHE-REST-DE-SRL1",`
+            `"parameters": {`
+              `"class": "HTTP",`
+              `"title": "An insecure deserialization vulnerability has been discovered in Apache Struts 2 REST Plugin. A remote attacker could exploit this vulnerability by sending a crafted request to the target server. Successful exploitation will allow an attacker to execute arbitrary code with the privileges of the server.",`
+              `"url": "https://threatlabs.juniper.net/home/search/#/details/?sigtype=ips&sigid=HTTP:APACHE:APACHE-REST-DE-SRL1"`
+            `}`
+          `}`
+        `]`
+      `},`
+      `{`
+        `"snort": [`
+          `{`
+            `"id": "44315",`
+            `"parameters": {`
+              `"class": "attempted-admin",`
+              `"title": "SERVER-WEBAPP Java XML deserialization remote code execution attempt",`
+              `"url": "https://snort.org/rule_docs/1-44315/"`
+            `}`
+          `}`
+        `]`
+      `},`
+      `{`
+        `"suricata": [`
+          `{`
+            `"id": "2024663",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin XStream RCE (ProcessBuilder)",`
+              `"url": "http://doc.emergingthreats.net/2024663/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024664",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin XStream RCE (Runtime.Exec)",`
+              `"url": "http://doc.emergingthreats.net/2024664/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024668",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin ysoserial Usage (B64) 1",`
+              `"url": "http://doc.emergingthreats.net/2024668/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024669",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin ysoserial Usage (B64) 2",`
+              `"url": "http://doc.emergingthreats.net/2024669/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024670",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin ysoserial Usage (B64) 3",`
+              `"url": "http://doc.emergingthreats.net/2024670/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024671",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin (B64) 4",`
+              `"url": "http://doc.emergingthreats.net/2024671/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024672",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin (B64) 5",`
+              `"url": "http://doc.emergingthreats.net/2024672/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024673",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin (B64) 6",`
+              `"url": "http://doc.emergingthreats.net/2024673/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024674",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin (Runtime.Exec)",`
+              `"url": "http://doc.emergingthreats.net/2024674/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024675",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin (ProcessBuilder)",`
+              `"url": "http://doc.emergingthreats.net/2024675/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2024843",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET SCAN struts-pwn User-Agent",`
+              `"url": "http://doc.emergingthreats.net/2024843/"`
+            `}`
+          `},`
+          `{`
+            `"id": "2027516",`
+            `"parameters": {`
+              `"class": "attempted-user",`
+              `"title": "ET EXPLOIT Apache Struts 2 REST Plugin Vulnerability (CVE-2017-9805)",`
+              `"url": "http://doc.emergingthreats.net/2027516/"`
+            `}`
+          `}`
+        `]`
+      `}`
+    `]`
+  `}`
+`}`
 
 ### Getting inspection scripts (remote and local vulnerability scanners)
 
