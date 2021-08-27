@@ -81,7 +81,8 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 
 ### Vulnerability defense patches and rules
 #### Available methods 
-* `get_advisory()`: Returns preventive data such patches, fixes, bugs, bulletins 
+* `get_advisory()`: Returns preventive data such fixes, bugs, bulletins & link to patches page.
+* `get_patches()`: Returns list vulnerable packages, version fixed & non fixed and pactch status. As of today, this feature covers 3 vendors (Ubuntu, Debian & Redhat). It will be extended to Microsoft, IBM, Gentoo, Suse, Oracle & other vendors whenever the data is available. 
 * `get_rules()`: Retrieves detective data such IPS / IDS rules and more.
 * `get_all()`: Invokes both` get_advisory()` and `get_rules()`
 
@@ -93,6 +94,10 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     advisory = Preventive(cve).get_advisory()
     print(advisory)
 
+    cve = "CVE-2011-3597"
+    patches = Preventive(cve).get_patches()
+    print(patches)
+
     # only detective data 
     from core.Defense import Detective
    
@@ -100,7 +105,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     rules = Detective(cve).get_rules()
     print(rules)
 
-    # Now lets do both
+    # Now lets do all
     from core.Defense import Defense
  
     cve = "CVE-2017-5638"
