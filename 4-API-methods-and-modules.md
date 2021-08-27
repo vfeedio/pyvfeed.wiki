@@ -6,7 +6,7 @@ The actual version, `0.9`, comes with the basic methods and modules to achieve t
 * **core/Information** : Used to render information about vulnerability (CVE) alongside and references.
 * **core/Classification** : Used to enumerate information regarding the affected packages, the affected targets, configurations (CPEs & packages or libraries) and the weaknesses related to them such as CWE, WASC, CAPEC, categories such as CERT C++, CWE/SANS Top 25, OWASP Top lists and more.
 * **core/Risk** : Used to display CVSS 2 and CVSS 3 scores.
-* **core/Defense** : Leveraged to list detective and preventive defense rules such fixes, bug ids, advisory bulletins, IPS rules and much more.
+* **core/Defense** : Leveraged to list detective and preventive defense rules such affected packages, patches, fixes, bug ids, advisory bulletins, IPS rules and much more.
 * **core/Inspection** : Used to list the scripts and signatures related to vulnerability scanners.
 * **core/Exploitation** : Leveraged to get the available PoCs and exploits from many sources related to the vulnerability
 
