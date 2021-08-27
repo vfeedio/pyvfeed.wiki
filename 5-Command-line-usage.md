@@ -618,7 +618,7 @@ The JSON will look like ( DATA REMOVED FOR CONFIDENTIALITY PURPOSES)
        "classification":{  },
        "risk":{  },
        "inspection":{  },
-       "exploitation":[  ],
+       "exploitation":{  },
        "defense":{  }
     }
 
