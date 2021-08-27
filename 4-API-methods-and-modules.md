@@ -12,5 +12,5 @@ The actual version, `0.9`, comes with the basic methods and modules to achieve t
 
 ### Modules
 * **core/Export** : Performs a full vulnerability metadata extraction and create a JSON/YAML content file ready to be used and consumed.
-* **lib/Update** : Performs an automated database update from vFeed IO private repositories.
+* **lib/Update** : Performs an automated database update from vFeed, Inc. private repositories.
 * **lib/Search** : Offers basic capability to search for CVE CPE and CWE occurrences.
