@@ -236,6 +236,49 @@ Patches, fixes, hot fixes, bugs ids, rules etc are retrieved using `--defense`:
         ]
       }
     ],
+  "patches": [
+        {
+          "redhat": {
+            "date_published": "2017-09-05T00:00:00Z",
+            "description": "The REST Plugin in Apache Struts2 is using a XStreamHandler with an instance of XStream for deserialization without any type filtering which could lead to Remote Code Execution when deserializing XML payloads. An attacker could use this flaw to execute arbitrary code or conduct further attacks.|The REST Plugin in Apache Struts 2.1.1 through 2.3.x before 2.3.34 and 2.5.x before 2.5.13 uses an XStreamHandler with an instance of XStream for deserialization without any type filtering, which can lead to Remote Code Execution when deserializing XML payloads.|",
+            "packages": [
+              {
+                "struts": [
+                  {
+                    "product": "Red Hat Enterprise Linux 5",
+                    "version_fixed": "",
+                    "version_not_fixed": "struts",
+                    "status": "Not affected"
+                  },
+                  {
+                    "product": "Red Hat JBoss Data Virtualization 6",
+                    "version_fixed": "",
+                    "version_not_fixed": "struts",
+                    "status": "Not affected"
+                  },
+                  {
+                    "product": "Red Hat JBoss Fuse Service Works 6",
+                    "version_fixed": "",
+                    "version_not_fixed": "struts",
+                    "status": "Not affected"
+                  },
+                  {
+                    "product": "Red Hat JBoss Operations Network 3",
+                    "version_fixed": "",
+                    "version_not_fixed": "struts",
+                    "status": "Not affected"
+                  },
+                  {
+                    "product": "Red Hat Satellite 5",
+                    "version_fixed": "",
+                    "version_not_fixed": "struts",
+                    "status": "Not affected"
+                  }
+                ]
+              }
+            ]
+          }
+        },
     "detective": [
       {
         "snort": [
