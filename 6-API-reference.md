@@ -82,7 +82,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 ### Vulnerability defense patches and rules
 #### Available methods 
 * `get_advisory()`: Returns preventive data such fixes, bugs, bulletins & link to patches page.
-* `get_patches()`: Returns list vulnerable packages, version fixed & non fixed and pactch status. As of today, this feature covers 3 vendors (Ubuntu, Debian & Redhat). It will be extended to Microsoft, IBM, Gentoo, Suse, Oracle & other vendors whenever the data is available. 
+* `get_patches()`: Returns list vulnerable packages, version fixed & non fixed and pactch status. As of today, this feature covers 4 vendors (Ubuntu, Debian, Redhat & Apache). It will be extended to Microsoft, IBM, Gentoo, Suse, Oracle & other vendors whenever the data is available. 
 * `get_rules()`: Retrieves detective data such IPS / IDS rules and more.
 * `get_all()`: Invokes both` get_advisory()` and `get_rules()`
 
