@@ -162,7 +162,7 @@ Targets, packages and weaknesses can be retrieved using `--classification` metho
 The risk scores, severity and more metrics are displayed using the following method `--risk`:
 
     ./pyvfeed.py --risk CVE-2017-9805
-{
+    {
   "risk": {
     "cvss": {
       "cvss2": {
@@ -206,10 +206,12 @@ The risk scores, severity and more metrics are displayed using the following met
         "product": "Struts",
         "required_action": "Apply updates per vendor instructions.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          }
+        }
       }
     }
-  }
-}
+
+
 
 ### Getting defense rules
 
