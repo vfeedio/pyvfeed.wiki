@@ -66,6 +66,9 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
 * `get_cvss2()`: Returns CVSS 2 vectors and scores
 * `get_cvss3()`: Returns CVSS 3 vectors and scores
 * `get_cvss()`: Invokes both` get_cvss2()` and `get_cvss3()`
+* `get_kev()`: Returns KEV parameters
+* `get_epss()`: Returns EPSS probability & percentile
+* `get_risk()`: Returns all above (cvss, epss & kev)
 
 #### API snippet 
     from core.Risk import Risk
@@ -78,6 +81,15 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     print(cvss2)
     print(cvss3)
     print(cvss)
+
+#### API snippet 
+    from core.Risk import Risk
+
+    cve = "CVE-2017-0199"
+    risk = Classification(cve).get_risk()
+
+    print(risk)
+
 
 ### Vulnerability defense patches and rules
 #### Available methods 
