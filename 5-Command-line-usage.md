@@ -164,32 +164,50 @@ The risk scores, severity and more metrics are displayed using the following met
     ./pyvfeed.py --risk CVE-2017-9805
     {
       "risk": {
-    "cvss": {
-      "cvss2": {
-        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
-        "base_score": "6.8",
-        "impact_score": "6.4",
-        "exploit_score": "8.6",
-        "access_vector": "NETWORK",
-        "access_complexity": "MEDIUM",
-        "authentication": "NONE",
-        "confidentiality_impact": "PARTIAL",
-        "integrity_impact": "PARTIAL",
-        "availability_impact": "PARTIAL"
-      },
-      "cvss3": {
-        "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-        "base_score": "8.1",
-        "impact_score": "5.9",
-        "exploit_score": "2.2",
-        "attack_vector": "NETWORK",
-        "attack_complexity": "HIGH",
-        "privileges_required": "NONE",
-        "user_interaction": "NONE",
-        "score": "UNCHANGED",
-        "confidentiality_impact": "HIGH",
-        "integrity_impact": "HIGH",
-        "availability_impact": "HIGH"
+        "cvss": {
+          "cvss2": {
+            "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+            "base_score": "6.8",
+            "impact_score": "6.4",
+            "exploit_score": "8.6",
+            "access_vector": "NETWORK",
+            "access_complexity": "MEDIUM",
+            "authentication": "NONE",
+            "confidentiality_impact": "PARTIAL",
+            "integrity_impact": "PARTIAL",
+            "availability_impact": "PARTIAL"
+          },
+          "cvss3": {
+            "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "base_score": "8.1",
+            "impact_score": "5.9",
+            "exploit_score": "2.2",
+            "attack_vector": "NETWORK",
+            "attack_complexity": "HIGH",
+            "privileges_required": "NONE",
+            "user_interaction": "NONE",
+            "score": "UNCHANGED",
+            "confidentiality_impact": "HIGH",
+            "integrity_impact": "HIGH",
+            "availability_impact": "HIGH"
+          }
+        },
+        "epss": {
+          "probability": 0.95975,
+          "percentile": 0.99987
+        },
+        "kev": {
+          "id": "CISA:BOD 22-01",
+          "parameters": {
+            "date_added": "2021-11-03",
+            "date_due": "2022-05-03",
+            "name": "Apache Struts Multiple Versions Remote Code Execution Vulnerability",
+            "vendor": "Apache",
+            "product": "Struts",
+            "required_action": "Apply updates per vendor instructions.",
+            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          }
+        }
       }
     }
 
