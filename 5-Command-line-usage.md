@@ -163,7 +163,7 @@ The risk scores, severity and more metrics are displayed using the following met
 
     ./pyvfeed.py --risk CVE-2017-9805
     {
-  "risk": {
+      "risk": {
     "cvss": {
       "cvss2": {
         "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
@@ -191,26 +191,7 @@ The risk scores, severity and more metrics are displayed using the following met
         "integrity_impact": "HIGH",
         "availability_impact": "HIGH"
       }
-    },
-    "epss": {
-      "probability": 0.95975,
-      "percentile": 0.99987
-    },
-    "kev": {
-      "id": "CISA:BOD 22-01",
-      "parameters": {
-        "date_added": "2021-11-03",
-        "date_due": "2022-05-03",
-        "name": "Apache Struts Multiple Versions Remote Code Execution Vulnerability",
-        "vendor": "Apache",
-        "product": "Struts",
-        "required_action": "Apply updates per vendor instructions.",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        }
-      }
     }
-
 
 
 ### Getting defense rules
