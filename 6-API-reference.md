@@ -63,6 +63,7 @@ The Python 3.x API returns data and error formatted using JSON with the respect,
     print(classification_data)
 
 ### Vulnerability risk
+#### Available methods 
 * `get_cvss2()`: Returns CVSS 2 vectors and scores
 * `get_cvss3()`: Returns CVSS 3 vectors and scores
 * `get_cvss()`: Invokes both` get_cvss2()` and `get_cvss3()`
