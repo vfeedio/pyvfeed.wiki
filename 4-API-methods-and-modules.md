@@ -1,6 +1,6 @@
 The methods and modules are a set of functions responsible to achieve a certain tasks such as getting information about vulnerabilities, exporting metadata into a file or regularly updating the threat database.
 
-The actual version, `0.9`, comes with the basic methods and modules to achieve the following tasks:
+The actual version, `1.2.0`, comes with the basic methods and modules to achieve the following tasks:
 
 ### Methods
 * **core/Information** : Used to render information about vulnerability (CVE) alongside and references.
