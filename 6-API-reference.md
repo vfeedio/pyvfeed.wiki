@@ -1,7 +1,7 @@
 The `api_sample.py` demonstrates the ability to call a method or module, which will be querying the data from your own programs/scripts/products by importing the appropriate libraries.
 
 ### Unified JSON response structure
-The Python 3.x API returns data and error formatted using JSON with the respect, whenever it is possible, of the following [structure](https://raw.githubusercontent.com/vfeedio/pyvfeed/master/schema/schema.json):
+The Python 3.x API returns data and error formatted using JSON with the respect, whenever it is possible, of the following [structure](https://raw.githubusercontent.com/vfeedio/pyvfeed/master/schema/schema-v1.4.json):
 #### Data response 
 
         "source": [
